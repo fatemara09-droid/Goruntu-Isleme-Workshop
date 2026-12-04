@@ -25,6 +25,9 @@ Bu proje, İYC Tech Workshop Series kapsamında Python ve OpenCV kullanılarak h
 ### 5. Gri Tonlama
 - grayscale.py
 
+## Test Dosyası
+- test_opencv.py
+
 ## Görsel Dosyaları
 - resim.jpg
 - gri_resim.jpg
