@@ -101,6 +101,73 @@ Bu proje, İYC Tech Workshop Series kapsamında Python ve OpenCV kullanılarak h
 
 ---
 
+## Ders 06 – Histogram Analizi ve Görüntü Teşhisi
+
+### Bu Derste Neler Yaptık?
+
+- OpenCV kullanarak görüntü histogramı oluşturduk.
+- `cv2.calcHist()` fonksiyonu ile piksel değerlerinin dağılımını analiz ettik.
+- `cv2.normalize()` kullanarak histogram değerlerini ölçeklendirdik.
+- Görüntülerin ortalama parlaklık ve standart sapma değerlerini hesapladık.
+- Görüntüleri karanlık, düşük kontrastlı, normal ve parlak olarak sınıflandırdık.
+- Farklı özelliklere sahip örnek görüntüler oluşturarak histogramları karşılaştırdık.
+
+### Kullanılan Dosya
+
+- [histogram_analizi.py](Ders-06/histogram_analizi.py)
+
+---
+
+## Ders 07 – Görüntü İyileştirme
+
+### Bu Derste Neler Yaptık?
+
+- Görüntü kontrastını artırmak için germe işlemi uyguladık.
+- Histogram eşitleme yöntemi ile görüntüleri iyileştirdik.
+- CLAHE yöntemi ile yerel kontrastı artırdık.
+- Renkli görüntüler üzerinde LAB renk uzayını kullandık.
+- Farklı görüntü iyileştirme yöntemlerinin sonuçlarını karşılaştırdık.
+
+### Kullanılan Dosya
+
+- [goruntu_iyilestirme.py](Ders-07/goruntu_iyilestirme.py)
+
+---
+
+## Ders 08 – Canlı Histogram Analizi
+
+### Bu Derste Neler Yaptık?
+
+- OpenCV kullanarak kameradan canlı görüntü aldık.
+- Canlı görüntünün gri tonlamalı hâlini oluşturduk.
+- Görüntü histogramını gerçek zamanlı olarak analiz ettik.
+- Görüntü germe, histogram eşitleme ve CLAHE yöntemlerini denedik.
+- Klavye tuşları ile farklı görüntü işleme modları arasında geçiş yaptık.
+
+### Kullanılan Dosya
+
+- [canli_histogram.py](Ders-08/canli_histogram.py)
+
+---
+
+## Ders 09 – Gürültü Azaltma ve Filtreleme
+
+### Bu Derste Neler Yaptık?
+
+- Görüntülere Gaussian gürültüsü ekledik.
+- Tuz-biber gürültüsü oluşturarak bozuk pikselleri inceledik.
+- Ortalama, Gaussian ve Median filtrelerini uyguladık.
+- PSNR değeri ile görüntü kalitesini ölçtük.
+- Filtrelerin sonuçlarını karşılaştırarak en iyi filtreyi belirledik.
+- Filtre boyutunu 5x5 yerine 7x7 yaparak sonuçlardaki değişimi gözlemledik.
+- Farklı görüntü boyutları kullanarak deneyler yaptık.
+
+### Kullanılan Dosya
+
+- [gurultu_azaltma.py](Ders-09/gurultu_azaltma.py)
+
+---
+
 ## Görsel Dosyaları
 
 - [resim.jpg](resim.jpg)
