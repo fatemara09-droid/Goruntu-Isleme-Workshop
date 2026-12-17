@@ -508,5 +508,4 @@ def calistir(kaynak=None):
 
 
 if __name__ == "__main__":
-    calistir("Ders-19/deniz.mp4")
- 
+    calistir("Ders-19/ship_video.mp4")
