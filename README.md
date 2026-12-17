@@ -354,9 +354,18 @@ Workshop süresince görüntü işleme tekniklerini öğrenmek, teorik bilgileri
 
 - Video üzerinde su üstündeki hedefleri tespit etmeyi denedik.
 - Görüntü işleme teknikleriyle hedef bölgelerini analiz ettik.
-- Tespit edilen hedefleri işaretledik.
-- Görüntü üzerinde sonuçları takip ettik.
+- Renk tabanlı ve hareket tabanlı tespit yöntemlerini uyguladık.
+- İki yöntemin sonuçlarını birleştirerek hedefleri belirledik.
+- Tespit edilen hedefleri görüntü üzerinde işaretledik.
 
+### Kullanılan Dosyalar
+
+- `su_ustu_hedef_tespiti.py`
+- `ship_video.mp4`
+
+### Sonuç Görseli
+
+![Su Üstü Hedef Tespiti](Ders-19/su_ustu_hedef_tespiti_sonucu.png) 
 ---
 
 ## Ders 20 – Otonom Karar Destek Sistemi
