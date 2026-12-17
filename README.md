@@ -1,17 +1,23 @@
-# Görüntü İşleme Workshop Projesi
+# 📷 Görüntü İşleme Workshop Projesi
 
-## Hakkında
+## 📌 Hakkında
 
-Bu proje, İYC Tech Workshop Series kapsamında Python ve OpenCV kullanılarak hazırlanmıştır. Workshop süresince görüntü işleme tekniklerini öğrenmek ve uygulamalı çalışmalar geliştirmek amacıyla farklı projeler gerçekleştirilmiştir.
+Bu proje, İYC Tech Workshop Series kapsamında Python ve OpenCV kullanılarak hazırlanmıştır.
 
-## Kullanılan Teknolojiler
+
+
+Workshop süresince görüntü işleme tekniklerini öğrenmek, teorik bilgileri uygulamaya aktarmak ve farklı görüntü/video işleme uygulamaları geliştirmek amacıyla çalışmalar gerçekleştirilmiştir.
+
+## 🛠️ Kullanılan Teknolojiler
 
 - Python 3
 - OpenCV
 - NumPy
 - Matplotlib
+- YOLOv8
 
 ---
+
 
 ## Ders 01 – Python ve OpenCV'ye Giriş
 
@@ -27,8 +33,8 @@ Bu proje, İYC Tech Workshop Series kapsamında Python ve OpenCV kullanılarak h
 
 ### Kullanılan Dosyalar
 
-- [test_opencv.py](Ders-01/test_opencv.py)
-- [resim_video_kamera.py](Ders-01/resim_video_kamera.py)
+- `test_opencv.py`
+- `resim_video_kamera.py`
 
 ---
 
@@ -45,7 +51,11 @@ Bu proje, İYC Tech Workshop Series kapsamında Python ve OpenCV kullanılarak h
 
 ### Kullanılan Dosya
 
-- [roi_rotation_zoom.py](Ders-02/roi_rotation_zoom.py)
+- `roi_rotation_zoom.py`
+
+### Görsel Sonuç
+
+- ROI, Döndürme ve Zoom Sonucu
 
 ---
 
@@ -63,7 +73,7 @@ Bu proje, İYC Tech Workshop Series kapsamında Python ve OpenCV kullanılarak h
 
 ### Kullanılan Dosya
 
-- [canli_filigran.py](Ders-03/canli_filigran.py)
+- `canli_filigran.py`
 
 ---
 
@@ -81,7 +91,7 @@ Bu proje, İYC Tech Workshop Series kapsamında Python ve OpenCV kullanılarak h
 
 ### Kullanılan Dosya
 
-- [video_kenar_kayit.py](Ders-04/video_kenar_kayit.py)
+- `video_kenar_kayit.py`
 
 ---
 
@@ -97,7 +107,11 @@ Bu proje, İYC Tech Workshop Series kapsamında Python ve OpenCV kullanılarak h
 
 ### Kullanılan Dosya
 
-- [grayscale.py](Ders-05/grayscale.py)
+- `grayscale.py`
+
+### Görsel Sonuç
+
+- Renkli ve Gri Görüntü Karşılaştırması
 
 ---
 
@@ -114,7 +128,11 @@ Bu proje, İYC Tech Workshop Series kapsamında Python ve OpenCV kullanılarak h
 
 ### Kullanılan Dosya
 
-- [histogram_analizi.py](Ders-06/histogram_analizi.py)
+- `histogram_analizi.py`
+
+### Görsel Sonuç
+
+- Histogram Analizi Sonucu
 
 ---
 
@@ -130,7 +148,13 @@ Bu proje, İYC Tech Workshop Series kapsamında Python ve OpenCV kullanılarak h
 
 ### Kullanılan Dosya
 
-- [goruntu_iyilestirme.py](Ders-07/goruntu_iyilestirme.py)
+- `goruntu_iyilestirme.py`
+
+### Görsel Sonuçlar
+
+- Deney A – Düşük Kontrast
+- Deney B – Dengesiz Işık
+- Deney C – Renkli Görüntü Karşılaştırması
 
 ---
 
@@ -146,7 +170,7 @@ Bu proje, İYC Tech Workshop Series kapsamında Python ve OpenCV kullanılarak h
 
 ### Kullanılan Dosya
 
-- [canli_histogram.py](Ders-08/canli_histogram.py)
+- `canli_histogram.py`
 
 ---
 
@@ -159,28 +183,248 @@ Bu proje, İYC Tech Workshop Series kapsamında Python ve OpenCV kullanılarak h
 - Ortalama, Gaussian ve Median filtrelerini uyguladık.
 - PSNR değeri ile görüntü kalitesini ölçtük.
 - Filtrelerin sonuçlarını karşılaştırarak en iyi filtreyi belirledik.
-- Filtre boyutunu 5x5 yerine 7x7 yaparak sonuçlardaki değişimi gözlemledik.
-- Farklı görüntü boyutları kullanarak deneyler yaptık.
+- Filtre boyutunu değiştirerek sonuçlardaki farklılıkları gözlemledik.
 
 ### Kullanılan Dosya
 
-- [gurultu_azaltma.py](Ders-09/gurultu_azaltma.py)
+- `gurultu_azaltma.py`
+
+### Görsel Sonuçlar
+
+- Gaussian Gürültü Sonucu
+- Tuz-Biber Gürültüsü Sonucu
 
 ---
 
-## Görsel Dosyaları
+## Ders 10 – Morfolojik İşlemler
 
-- [resim.jpg](resim.jpg)
-- [gri_resim.jpg](gri_resim.jpg)
+### Bu Derste Neler Yaptık?
 
-## Çıktılar
+- Morfolojik görüntü işleme yöntemlerini inceledik.
+- Erosion ve Dilation işlemlerini uyguladık.
+- Opening ve Closing yöntemlerini denedik.
+- Görüntüdeki gürültüleri ve küçük nesneleri analiz ettik.
+- Farklı morfolojik işlemlerin sonuçlarını karşılaştırdık.
 
-Uygulamalar sırasında oluşturulan çıktı dosyaları `ciktilar` klasöründe saklanmaktadır.
+### Kullanılan Dosya
 
-## Proje Amacı
+- `morfolojik_islemler.py`
 
-Bu projenin amacı, Python ve OpenCV kullanarak temel görüntü işleme tekniklerini öğrenmek, farklı görüntü ve video uygulamaları geliştirmek ve teorik bilgileri pratik çalışmalarla pekiştirmektir.
+---
 
-## Geliştirici
+## Ders 11 – Canny ve Sobel ile Kenar Tespiti
 
-Fatema 
+### Bu Derste Neler Yaptık?
+
+- Görüntüler üzerinde kenar tespiti gerçekleştirdik.
+- Gaussian Blur ile görüntüdeki gürültüyü azalttık.
+- Canny algoritmasını uyguladık.
+- Sobel X ve Sobel Y yöntemleriyle kenarları farklı yönlerde tespit ettik.
+- Farklı eşik değerlerinin sonuçlarını karşılaştırdık.
+
+### Kullanılan Dosya
+
+- `canny_sobel_kenar_tespiti.py`
+
+---
+
+## Ders 12 – Adaptif Eşikleme (Adaptive Thresholding)
+
+### Bu Derste Neler Yaptık?
+
+- Görüntüler üzerinde eşikleme yöntemlerini inceledik.
+- Sabit eşikleme yöntemini uyguladık.
+- Adaptive Mean ve Adaptive Gaussian yöntemlerini karşılaştırdık.
+- Block Size ve C parametrelerinin sonuçlara etkisini gözlemledik.
+- Farklı eşikleme yöntemleriyle görüntüleri analiz ettik.
+
+### Kullanılan Dosya
+
+- `adaptif_esikleme.py`
+
+---
+
+## Ders 13 – İleri Morfolojik İşlemler
+
+### Bu Derste Neler Yaptık?
+
+- İleri seviye morfolojik görüntü işleme yöntemlerini inceledik.
+- Farklı morfolojik işlemleri uyguladık.
+- Görüntü üzerindeki nesnelerin şekil ve sınırlarını analiz ettik.
+- İşlem sonuçlarını karşılaştırdık.
+
+### Kullanılan Dosya
+
+- `morfolojik_islemler.py`
+
+---
+
+## Ders 14 – Renk Maskesi ve Morfoloji
+
+### Bu Derste Neler Yaptık?
+
+- HSV renk uzayını inceledik.
+- Belirli renk aralıklarını kullanarak maskeleme yaptık.
+- Trackbar kullanarak renk eşiklerini değiştirdik.
+- Morfolojik işlemlerle maske üzerindeki gürültüleri azalttık.
+- Renk tabanlı nesne tespiti gerçekleştirdik.
+
+### Kullanılan Dosya
+
+- `renk_maskesi_morfoloji.py`
+
+---
+
+## Ders 15 – Nesne Tespiti ve Alan Filtresi
+
+### Bu Derste Neler Yaptık?
+
+- Görüntü üzerinde nesne tespiti gerçekleştirdik.
+- Kontur (Contour) yöntemini kullandık.
+- Nesnelerin alanlarını hesapladık.
+- Alan filtresi uygulayarak küçük nesneleri ayırt ettik.
+- Tespit edilen nesneleri sınırlayıcı kutularla gösterdik.
+
+### Kullanılan Dosya
+
+- `nesne_tespiti_alan_filtresi.py`
+
+---
+
+## Ders 16 – Nesne Takibi ve Çizgi Sayacı
+
+### Bu Derste Neler Yaptık?
+
+- Görüntü ve video üzerinde nesne takibi gerçekleştirdik.
+- Nesnelerin hareketlerini takip ettik.
+- Nesnelerin geçişlerini belirlemek için sanal çizgi kullandık.
+- Çizgiyi geçen nesneleri saydık.
+- Takip ve sayım sonuçlarını görüntü üzerinde gösterdik.
+
+### Kullanılan Dosya
+
+- `nesne_takibi_cizgi_sayaci.py`
+
+---
+
+## Ders 17 – Etkileşimli Görüntü İşleme Arayüzü
+
+### Bu Derste Neler Yaptık?
+
+- Görüntü işleme işlemleri için etkileşimli bir arayüz geliştirdik.
+- Video üzerinden nesne tespiti ve görüntü analizi yaptık.
+- Parlaklık ve kontrast ayarlarını değiştirdik.
+- Güven skoru değerini ayarladık.
+- İşlenmiş görüntülerin ekran görüntüsünü kaydettik.
+- Video kayıt işlemlerini uyguladık.
+
+### Kullanılan Dosya
+
+- `goruntu_isleme_arayuzu.py`
+
+### Gerekli Video
+
+- `people_cars.mp4`
+
+### Görsel Sonuç
+
+- Görüntü İşleme Arayüzü Sonucu
+
+---
+
+## Ders 18 – KVKK Yüz Maskeleme
+
+### Bu Derste Neler Yaptık?
+
+- Görüntü ve videolarda yüz tespiti gerçekleştirdik.
+- Haar Cascade yöntemini kullandık.
+- Yüzleri Blur, Mozaik ve Kapat yöntemleriyle maskeledik.
+- Kişisel verilerin korunması açısından görüntü maskelemenin önemini inceledik.
+- İşlenmiş görüntüleri kaydetmeyi uyguladık.
+
+### Kullanılan Dosya
+
+- `kvkk_maskeleme.py`
+
+---
+
+## Ders 19 – Su Üstü Hedef Tespiti
+
+### Bu Derste Neler Yaptık?
+
+- Video üzerinde su üstündeki hedefleri tespit etmeyi denedik.
+- Görüntü işleme teknikleriyle hedef bölgelerini analiz ettik.
+- Tespit edilen hedefleri işaretledik.
+- Görüntü üzerinde sonuçları takip ettik.
+
+---
+
+## Ders 20 – Otonom Karar Destek Sistemi
+
+### Bu Derste Neler Yaptık?
+
+- YOLO kullanarak nesne tespiti gerçekleştirdik.
+- Nesnelerin hareketlerini takip ettik.
+- Nesnelere benzersiz ID değerleri atadık.
+- Hedeflerin konumlarını analiz ettik.
+- Otonom karar destek mantığını uyguladık.
+- Analiz sonuçlarını ekrandaki bilgi panelinde gösterdik.
+
+### Kullanılan Dosya
+
+- `otonom_karar_destek.py`
+
+---
+
+## Ders 21 – YOLOv8 ile Nesne Tespiti
+
+### Bu Derste Neler Yaptık?
+
+- YOLOv8 kullanarak nesne tespiti gerçekleştirdik.
+- Bilgisayardan resim ve video seçerek analiz yaptık.
+- Farklı güven skorlarını (Confidence) inceledik.
+- Tespit edilen nesneleri kutular ve etiketlerle gösterdik.
+- Modelin performansını gözlemledik.
+
+### Kullanılan Dosya
+
+- `yolo_tespit.py`
+
+---
+
+## Ders 22 – Gerçek Zamanlı Yol Güvenliği Analizi
+
+### Bu Derste Neler Yaptık?
+
+- YOLO kullanarak araç tespiti gerçekleştirdik.
+- Araçları takip ederek benzersiz ID değerleri oluşturduk.
+- Araçları sol ve sağ şeritlere göre sınıflandırdık.
+- Şeritlerdeki araç sayılarını hesapladık.
+- Trafik yoğunluğunu analiz ettik.
+- FPS ve işlem süresi değerlerini takip ettik.
+- Analiz sonuçlarını JSON dosyasına kaydettik.
+
+### Kullanılan Dosya
+
+- `trafik_analizi.py`
+
+### Gerekli Video
+
+- `trafik.mp4`
+
+### Çıktı Dosyası
+
+- `ciktilar/trafik_analizi.json`
+
+
+## 📊 Çıktılar
+
+Uygulamalar sırasında oluşturulan çıktı dosyaları ilgili ders klasörlerinde bulunan `ciktilar` klasörlerinde saklanmaktadır.
+
+## 🎯 Proje Amacı
+
+Bu projenin amacı, Python ve OpenCV kullanarak temel ve ileri seviye görüntü işleme tekniklerini öğrenmek, farklı görüntü ve video uygulamaları geliştirmek ve teorik bilgileri pratik çalışmalarla pekiştirmektir.
+
+## 👩‍💻 Geliştirici
+
+Fatema  

@@ -1,0 +1,86 @@
+[
+  {
+    "kare": 30,
+    "fps": 5.1,
+    "seritler": {
+      "SOL SERIT": {
+        "anlik": 10,
+        "toplam": 14
+      },
+      "SAG SERIT": {
+        "anlik": 9,
+        "toplam": 14
+      }
+    }
+  },
+  {
+    "kare": 60,
+    "fps": 7.9,
+    "seritler": {
+      "SOL SERIT": {
+        "anlik": 8,
+        "toplam": 17
+      },
+      "SAG SERIT": {
+        "anlik": 8,
+        "toplam": 21
+      }
+    }
+  },
+  {
+    "kare": 90,
+    "fps": 5.0,
+    "seritler": {
+      "SOL SERIT": {
+        "anlik": 7,
+        "toplam": 19
+      },
+      "SAG SERIT": {
+        "anlik": 6,
+        "toplam": 22
+      }
+    }
+  },
+  {
+    "kare": 120,
+    "fps": 5.9,
+    "seritler": {
+      "SOL SERIT": {
+        "anlik": 9,
+        "toplam": 22
+      },
+      "SAG SERIT": {
+        "anlik": 9,
+        "toplam": 26
+      }
+    }
+  },
+  {
+    "kare": 150,
+    "fps": 4.7,
+    "seritler": {
+      "SOL SERIT": {
+        "anlik": 10,
+        "toplam": 25
+      },
+      "SAG SERIT": {
+        "anlik": 10,
+        "toplam": 29
+      }
+    }
+  },
+  {
+    "kare": 180,
+    "fps": 5.7,
+    "seritler": {
+      "SOL SERIT": {
+        "anlik": 6,
+        "toplam": 28
+      },
+      "SAG SERIT": {
+        "anlik": 8,
+        "toplam": 34
+      }
+    }
+  }
+]

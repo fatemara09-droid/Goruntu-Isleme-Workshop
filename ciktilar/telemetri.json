@@ -1,0 +1,338 @@
+[
+  {
+    "kare": 10,
+    "komut": "SOLA DON",
+    "sapma": -310,
+    "alarm": false
+  },
+  {
+    "kare": 20,
+    "komut": "SOLA DON",
+    "sapma": -295,
+    "alarm": false
+  },
+  {
+    "kare": 30,
+    "komut": "SOLA DON",
+    "sapma": -271,
+    "alarm": false
+  },
+  {
+    "kare": 40,
+    "komut": "SOLA DON",
+    "sapma": -239,
+    "alarm": false
+  },
+  {
+    "kare": 50,
+    "komut": "SOLA DON",
+    "sapma": -207,
+    "alarm": false
+  },
+  {
+    "kare": 60,
+    "komut": "SOLA DON",
+    "sapma": -175,
+    "alarm": false
+  },
+  {
+    "kare": 70,
+    "komut": "SOLA DON",
+    "sapma": -143,
+    "alarm": false
+  },
+  {
+    "kare": 80,
+    "komut": "SOLA DON",
+    "sapma": -111,
+    "alarm": false
+  },
+  {
+    "kare": 90,
+    "komut": "SOLA DON",
+    "sapma": -79,
+    "alarm": false
+  },
+  {
+    "kare": 100,
+    "komut": "ILERI GIT",
+    "sapma": -47,
+    "alarm": false
+  },
+  {
+    "kare": 110,
+    "komut": "ILERI GIT",
+    "sapma": -15,
+    "alarm": false
+  },
+  {
+    "kare": 120,
+    "komut": "ILERI GIT",
+    "sapma": 17,
+    "alarm": true
+  },
+  {
+    "kare": 130,
+    "komut": "ILERI GIT",
+    "sapma": 49,
+    "alarm": true
+  },
+  {
+    "kare": 140,
+    "komut": "SAGA DON",
+    "sapma": 81,
+    "alarm": true
+  },
+  {
+    "kare": 150,
+    "komut": "SAGA DON",
+    "sapma": 113,
+    "alarm": true
+  },
+  {
+    "kare": 160,
+    "komut": "SAGA DON",
+    "sapma": 145,
+    "alarm": true
+  },
+  {
+    "kare": 170,
+    "komut": "SAGA DON",
+    "sapma": 177,
+    "alarm": true
+  },
+  {
+    "kare": 180,
+    "komut": "SAGA DON",
+    "sapma": 209,
+    "alarm": true
+  },
+  {
+    "kare": 190,
+    "komut": "SAGA DON",
+    "sapma": 241,
+    "alarm": true
+  },
+  {
+    "kare": 200,
+    "komut": "SAGA DON",
+    "sapma": 273,
+    "alarm": true
+  },
+  {
+    "kare": 210,
+    "komut": "SAGA DON",
+    "sapma": 294,
+    "alarm": false
+  },
+  {
+    "kare": 220,
+    "komut": "SAGA DON",
+    "sapma": 310,
+    "alarm": false
+  },
+  {
+    "kare": 230,
+    "komut": "HEDEF YOK - TARAMA",
+    "sapma": 0,
+    "alarm": false
+  },
+  {
+    "kare": 240,
+    "komut": "HEDEF YOK - TARAMA",
+    "sapma": 0,
+    "alarm": false
+  },
+  {
+    "kare": 250,
+    "komut": "HEDEF YOK - TARAMA",
+    "sapma": 0,
+    "alarm": false
+  },
+  {
+    "kare": 260,
+    "komut": "SOLA DON",
+    "sapma": -310,
+    "alarm": false
+  },
+  {
+    "kare": 270,
+    "komut": "SOLA DON",
+    "sapma": -295,
+    "alarm": false
+  },
+  {
+    "kare": 280,
+    "komut": "SOLA DON",
+    "sapma": -271,
+    "alarm": false
+  },
+  {
+    "kare": 290,
+    "komut": "SOLA DON",
+    "sapma": -239,
+    "alarm": false
+  },
+  {
+    "kare": 300,
+    "komut": "SOLA DON",
+    "sapma": -207,
+    "alarm": false
+  },
+  {
+    "kare": 310,
+    "komut": "SOLA DON",
+    "sapma": -175,
+    "alarm": false
+  },
+  {
+    "kare": 320,
+    "komut": "SOLA DON",
+    "sapma": -143,
+    "alarm": false
+  },
+  {
+    "kare": 330,
+    "komut": "SOLA DON",
+    "sapma": -111,
+    "alarm": false
+  },
+  {
+    "kare": 340,
+    "komut": "SOLA DON",
+    "sapma": -79,
+    "alarm": false
+  },
+  {
+    "kare": 350,
+    "komut": "ILERI GIT",
+    "sapma": -47,
+    "alarm": false
+  },
+  {
+    "kare": 360,
+    "komut": "ILERI GIT",
+    "sapma": -15,
+    "alarm": false
+  },
+  {
+    "kare": 370,
+    "komut": "ILERI GIT",
+    "sapma": 17,
+    "alarm": true
+  },
+  {
+    "kare": 380,
+    "komut": "ILERI GIT",
+    "sapma": 49,
+    "alarm": true
+  },
+  {
+    "kare": 390,
+    "komut": "SAGA DON",
+    "sapma": 81,
+    "alarm": true
+  },
+  {
+    "kare": 400,
+    "komut": "SAGA DON",
+    "sapma": 113,
+    "alarm": true
+  },
+  {
+    "kare": 410,
+    "komut": "SAGA DON",
+    "sapma": 145,
+    "alarm": true
+  },
+  {
+    "kare": 420,
+    "komut": "SAGA DON",
+    "sapma": 177,
+    "alarm": true
+  },
+  {
+    "kare": 430,
+    "komut": "SAGA DON",
+    "sapma": 209,
+    "alarm": true
+  },
+  {
+    "kare": 440,
+    "komut": "SAGA DON",
+    "sapma": 241,
+    "alarm": true
+  },
+  {
+    "kare": 450,
+    "komut": "SAGA DON",
+    "sapma": 273,
+    "alarm": true
+  },
+  {
+    "kare": 460,
+    "komut": "SAGA DON",
+    "sapma": 294,
+    "alarm": false
+  },
+  {
+    "kare": 470,
+    "komut": "SAGA DON",
+    "sapma": 310,
+    "alarm": false
+  },
+  {
+    "kare": 480,
+    "komut": "HEDEF YOK - TARAMA",
+    "sapma": 0,
+    "alarm": false
+  },
+  {
+    "kare": 490,
+    "komut": "HEDEF YOK - TARAMA",
+    "sapma": 0,
+    "alarm": false
+  },
+  {
+    "kare": 500,
+    "komut": "HEDEF YOK - TARAMA",
+    "sapma": 0,
+    "alarm": false
+  },
+  {
+    "kare": 510,
+    "komut": "SOLA DON",
+    "sapma": -310,
+    "alarm": false
+  },
+  {
+    "kare": 520,
+    "komut": "SOLA DON",
+    "sapma": -295,
+    "alarm": false
+  },
+  {
+    "kare": 530,
+    "komut": "SOLA DON",
+    "sapma": -271,
+    "alarm": false
+  },
+  {
+    "kare": 540,
+    "komut": "SOLA DON",
+    "sapma": -239,
+    "alarm": false
+  },
+  {
+    "kare": 550,
+    "komut": "SOLA DON",
+    "sapma": -207,
+    "alarm": false
+  },
+  {
+    "kare": 560,
+    "komut": "SOLA DON",
+    "sapma": -175,
+    "alarm": false
+  }
+]
