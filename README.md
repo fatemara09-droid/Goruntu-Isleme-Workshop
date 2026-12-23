@@ -492,8 +492,10 @@ Proje kapsamında temel görüntü işlemeden başlayarak ileri seviye görünt�
 
 ### Görsel Sonuç
 
-![Ders 22 - Gerçek Zamanlı Yol Güvenliği Analizi](Ders-22/ciktilar/trafik_analizi_sonucu.png.webp)
- 
+### Görsel Sonuç
+
+![Ders 22 - Gerçek Zamanlı Yol Güvenliği Analizi](https://raw.githubusercontent.com/fatemara09-droid/Goruntu-Isleme-Workshop/main/Ders-22/ciktilar/trafik_analizi_sonucu.png.webp)
+
 ---
 
 ## 📊 Çıktılar
