@@ -490,8 +490,7 @@ Proje kapsamında temel görüntü işlemeden başlayarak ileri seviye görünt�
 
 ### Görsel Sonuç
 
-![Trafik Analizi Sonucu](Ders-22/ciktilar/trafik_analizi_sonucu.png.png)
-
+![Ders 22 - Trafik Analizi](Ders-22/ciktilar/trafik_analizi_sonucu.png.png) 
 ---
 
 ## 📊 Çıktılar
