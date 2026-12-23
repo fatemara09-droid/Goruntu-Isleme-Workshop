@@ -1,12 +1,12 @@
 # 📷 Görüntü İşleme Workshop Projesi
 
-## 📌 Hakkında
+## 📌 Proje Hakkında
 
 Bu proje, İYC Tech Workshop Series kapsamında Python ve OpenCV kullanılarak hazırlanmıştır.
 
-
-
 Workshop süresince görüntü işleme tekniklerini öğrenmek, teorik bilgileri uygulamaya aktarmak ve farklı görüntü/video işleme uygulamaları geliştirmek amacıyla çalışmalar gerçekleştirilmiştir.
+
+Proje kapsamında temel görüntü işlemeden başlayarak ileri seviye görüntü analizi, nesne tespiti, nesne takibi, YOLOv8 ve trafik analizi gibi konular üzerinde çalışılmıştır.
 
 ## 🛠️ Kullanılan Teknolojiler
 
@@ -17,7 +17,6 @@ Workshop süresince görüntü işleme tekniklerini öğrenmek, teorik bilgileri
 - YOLOv8
 
 ---
-
 
 ## Ders 01 – Python ve OpenCV'ye Giriş
 
@@ -55,7 +54,7 @@ Workshop süresince görüntü işleme tekniklerini öğrenmek, teorik bilgileri
 
 ### Görsel Sonuç
 
-- ROI, Döndürme ve Zoom Sonucu
+![ROI, Döndürme ve Zoom Sonucu](Ders-02/roi_dondurme_zoom_sonuclari.png)
 
 ---
 
@@ -111,7 +110,7 @@ Workshop süresince görüntü işleme tekniklerini öğrenmek, teorik bilgileri
 
 ### Görsel Sonuç
 
-- Renkli ve Gri Görüntü Karşılaştırması
+![Renkli ve Gri Görüntü Karşılaştırması](Ders-05/orijinal_geri_karsilastirma.png)
 
 ---
 
@@ -132,7 +131,7 @@ Workshop süresince görüntü işleme tekniklerini öğrenmek, teorik bilgileri
 
 ### Görsel Sonuç
 
-- Histogram Analizi Sonucu
+![Histogram Analizi Sonucu](Ders-06/histogram_analizi_sonucu.png)
 
 ---
 
@@ -152,9 +151,17 @@ Workshop süresince görüntü işleme tekniklerini öğrenmek, teorik bilgileri
 
 ### Görsel Sonuçlar
 
-- Deney A – Düşük Kontrast
-- Deney B – Dengesiz Işık
-- Deney C – Renkli Görüntü Karşılaştırması
+**Deney A – Düşük Kontrast**
+
+![Deney A - Düşük Kontrast](Ders-07/deney_A_dusuk_kontrast.png)
+
+**Deney B – Dengesiz Işık**
+
+![Deney B - Dengesiz Işık](Ders-07/deney_B_dengesiz_isik.png)
+
+**Deney C – Renkli Görüntü Karşılaştırması**
+
+![Deney C - Renkli Görüntü Karşılaştırması](Ders-07/deney_c_renkli_karsilastirma.png)
 
 ---
 
@@ -191,8 +198,13 @@ Workshop süresince görüntü işleme tekniklerini öğrenmek, teorik bilgileri
 
 ### Görsel Sonuçlar
 
-- Gaussian Gürültü Sonucu
-- Tuz-Biber Gürültüsü Sonucu
+**Gaussian Gürültü Sonucu**
+
+![Gaussian Gürültü Sonucu](Ders-09/gaussian_gurultu_sonucu.png)
+
+**Tuz-Biber Gürültüsü Sonucu**
+
+![Tuz-Biber Gürültüsü Sonucu](Ders-09/tuz_biber_gurultu_sonucu.png)
 
 ---
 
@@ -210,6 +222,10 @@ Workshop süresince görüntü işleme tekniklerini öğrenmek, teorik bilgileri
 
 - `morfolojik_islemler.py`
 
+### Görsel Sonuç
+
+![Morfolojik İşlemler](Ders-10/sonuc.png)
+
 ---
 
 ## Ders 11 – Canny ve Sobel ile Kenar Tespiti
@@ -225,6 +241,20 @@ Workshop süresince görüntü işleme tekniklerini öğrenmek, teorik bilgileri
 ### Kullanılan Dosya
 
 - `canny_sobel_kenar_tespiti.py`
+
+### Görsel Sonuçlar
+
+**Sonuç 1**
+
+![Canny ve Sobel Sonuç 1](Ders-11/sonuc1.png)
+
+**Sonuç 2**
+
+![Canny ve Sobel Sonuç 2](Ders-11/sonuc2.png)
+
+**Sonuç 3**
+
+![Canny ve Sobel Sonuç 3](Ders-11/sonuc3.png)
 
 ---
 
@@ -242,20 +272,31 @@ Workshop süresince görüntü işleme tekniklerini öğrenmek, teorik bilgileri
 
 - `adaptif_esikleme.py`
 
+### Görsel Sonuç
+
+![Adaptif Eşikleme](Ders-12/adaptif_esikleme_sonucu.png)
+
 ---
 
-## Ders 13 – İleri Morfolojik İşlemler
+## Ders 13 – İleri Morfolojik Analiz
 
 ### Bu Derste Neler Yaptık?
 
-- İleri seviye morfolojik görüntü işleme yöntemlerini inceledik.
-- Farklı morfolojik işlemleri uyguladık.
-- Görüntü üzerindeki nesnelerin şekil ve sınırlarını analiz ettik.
-- İşlem sonuçlarını karşılaştırdık.
+- Farklı geometrik nesnelerden test görüntüsü oluşturduk.
+- Erozyon ve Genişleme işlemlerini uyguladık.
+- Opening ve Closing yöntemlerini inceledik.
+- Morfolojik Gradyan yöntemiyle nesne sınırlarını analiz ettik.
+- Top Hat ve Black Hat işlemlerini uyguladık.
+- Farklı morfolojik işlemlerin sonuçlarını karşılaştırdık.
+- Sekiz farklı görüntüyü tek bir sonuç panelinde gösterdik.
 
 ### Kullanılan Dosya
 
-- `morfolojik_islemler.py`
+- `gelismis_morfoloji.py`
+
+### Görsel Sonuç
+
+![İleri Morfolojik Analiz](Ders-13/sonuc.png)
 
 ---
 
@@ -273,6 +314,10 @@ Workshop süresince görüntü işleme tekniklerini öğrenmek, teorik bilgileri
 
 - `renk_maskesi_morfoloji.py`
 
+### Görsel Sonuç
+
+![Renk Maskesi ve Morfoloji](Ders-14/sonuc.png)
+
 ---
 
 ## Ders 15 – Nesne Tespiti ve Alan Filtresi
@@ -289,6 +334,10 @@ Workshop süresince görüntü işleme tekniklerini öğrenmek, teorik bilgileri
 
 - `nesne_tespiti_alan_filtresi.py`
 
+### Görsel Sonuç
+
+![Nesne Tespiti ve Alan Filtresi](Ders-15/sonuc.png)
+
 ---
 
 ## Ders 16 – Nesne Takibi ve Çizgi Sayacı
@@ -304,6 +353,10 @@ Workshop süresince görüntü işleme tekniklerini öğrenmek, teorik bilgileri
 ### Kullanılan Dosya
 
 - `nesne_takibi_cizgi_sayaci.py`
+
+### Görsel Sonuç
+
+![Nesne Takibi ve Çizgi Sayacı](Ders-16/sonuc.png)
 
 ---
 
@@ -328,7 +381,7 @@ Workshop süresince görüntü işleme tekniklerini öğrenmek, teorik bilgileri
 
 ### Görsel Sonuç
 
-- Görüntü İşleme Arayüzü Sonucu
+![Görüntü İşleme Arayüzü](Ders-17/goruntu_isleme_sonucu.png.png)
 
 ---
 
@@ -342,9 +395,10 @@ Workshop süresince görüntü işleme tekniklerini öğrenmek, teorik bilgileri
 - Kişisel verilerin korunması açısından görüntü maskelemenin önemini inceledik.
 - İşlenmiş görüntüleri kaydetmeyi uyguladık.
 
-### Kullanılan Dosya
+### Kullanılan Dosyalar
 
 - `kvkk_maskeleme.py`
+- `haarcascade_frontalface_default.xml`
 
 ---
 
@@ -363,9 +417,10 @@ Workshop süresince görüntü işleme tekniklerini öğrenmek, teorik bilgileri
 - `su_ustu_hedef_tespiti.py`
 - `ship_video.mp4`
 
-### Sonuç Görseli
+### Görsel Sonuç
 
-![Su Üstü Hedef Tespiti](Ders-19/su_ustu_hedef_tespiti_sonucu.png) 
+![Su Üstü Hedef Tespiti](Ders-19/su_ustu_hedef_tespiti_sonucu.png)
+
 ---
 
 ## Ders 20 – Otonom Karar Destek Sistemi
@@ -383,6 +438,10 @@ Workshop süresince görüntü işleme tekniklerini öğrenmek, teorik bilgileri
 
 - `otonom_karar_destek.py`
 
+### Görsel Sonuç
+
+![Otonom Karar Destek Sistemi](Ders-20/otonom_karar_destek_sonucu.png.png)
+
 ---
 
 ## Ders 21 – YOLOv8 ile Nesne Tespiti
@@ -398,6 +457,10 @@ Workshop süresince görüntü işleme tekniklerini öğrenmek, teorik bilgileri
 ### Kullanılan Dosya
 
 - `yolo_tespit.py`
+
+### Görsel Sonuç
+
+![YOLOv8 Nesne Tespiti](Ders-21/yolov8_sonucu.png.png)
 
 ---
 
@@ -425,10 +488,17 @@ Workshop süresince görüntü işleme tekniklerini öğrenmek, teorik bilgileri
 
 - `ciktilar/trafik_analizi.json`
 
+### Görsel Sonuç
+
+![Trafik Analizi Sonucu](Ders-22/ciktilar/trafik_analizi_sonucu.png.png)
+
+---
 
 ## 📊 Çıktılar
 
-Uygulamalar sırasında oluşturulan çıktı dosyaları ilgili ders klasörlerinde bulunan `ciktilar` klasörlerinde saklanmaktadır.
+Uygulamalar sırasında oluşturulan çıktı dosyaları ilgili ders klasörlerinde saklanmaktadır.
+
+Görsel sonuçlar, ilgili derslerin bölümlerinde gösterilmiştir.
 
 ## 🎯 Proje Amacı
 
@@ -436,4 +506,4 @@ Bu projenin amacı, Python ve OpenCV kullanarak temel ve ileri seviye görüntü
 
 ## 👩‍💻 Geliştirici
 
-Fatema  
+Fatema
